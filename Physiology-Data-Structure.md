@@ -1,3 +1,6 @@
+## Architecture
+Physiology data will be organized into a tree structure following gross anatomy. Systems & compartments will be placed in the deepest appropriate node.
+
 ## Design Motivation
 #### Philosophical
 * Support differing levels of detail for any future physiology engines.

@@ -4,6 +4,4 @@ Welcome to the data-protocol wiki!
 
 DDS
 
-[Module Operational Schema](https://github.com/AdvancedModularManikin/data-protocol/wiki/Module-Operational-Schema)
-
-[Module Configuration](https://github.com/AdvancedModularManikin/data-protocol/wiki/Module-Configuration)
+[Module Capabilities & Configuration](https://github.com/AdvancedModularManikin/data-protocol/wiki/Module-Capabilities-&-Configuration)

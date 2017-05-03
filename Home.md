@@ -4,4 +4,4 @@ Welcome to the data-protocol wiki!
 
 DDS
 
-Configuration
+[Module Configuration](https://github.com/AdvancedModularManikin/data-protocol/wiki/Module-Configuration)

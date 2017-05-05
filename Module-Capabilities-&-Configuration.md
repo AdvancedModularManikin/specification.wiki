@@ -8,7 +8,7 @@ Finally, all of the resource inputs & outputs, configuration options, and capabi
 
 # Operational Schema
 
-The module Operational Schema is broken up into sections called Capabilities. Each Capability will have an associated name & description, and contain inputs, both required and optional, outputs, and configuration parameters. Capabilities may also have additional fields describing supported interventions as well as potential performance assessments.
+The module Operational Schema is broken up into sections called Capabilities. Each Capability will have an associated name & description. Capabilities will contain inputs, both required and optional, outputs, and configuration parameters. Capabilities may also have additional fields describing supported interventions as well as potential performance assessments.
 
 ---
 

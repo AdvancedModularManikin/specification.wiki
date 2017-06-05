@@ -20,6 +20,6 @@ We're currently leaning heavily toward XML-based Operational Schema, with XML Sc
 
 # Runtime Configuration
 
-- Module configuration is exposed via DDS
+- Module configuration is exposed via XML over DDS
 - Modules publish their current config
-- Module Configurator connects to system and publishes updates to module configs (with PKI signature, or at least strict version checking)
+- Module Configurator connects to system and publishes updates to module configs

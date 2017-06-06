@@ -18,8 +18,9 @@ We're currently leaning heavily toward XML-based Operational Schema, with XML Sc
 
 ---
 
-# Runtime Configuration
+# Runtime Configuration & Status
 
+- Status topic reports status enum (ready, initializing, error, etc.) & configuration
 - Module configuration is exposed via XML over DDS
 - Modules publish their current config
 - Module Configurator connects to system and publishes updates to module configs

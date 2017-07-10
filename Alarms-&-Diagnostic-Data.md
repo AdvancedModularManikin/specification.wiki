@@ -1,7 +1,7 @@
-# Errors
-Errors indicate a module can no longer provide a capability it was configured to.
+# Alarms
+Alarms indicate a module can no longer provide a capability it was configured to.
 
-Error data includes:
+Alarm data includes:
 * Affected module
 * Reporting module (not necessarily the same as affected)
 * Capabilities changed

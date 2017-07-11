@@ -13,6 +13,9 @@ The module Operational Schema is broken up into sections called Capabilities. Ea
 
 For example, an IV arm with a pulse and a battery could have three distinct Capabilities: Simulating/evaluating IV placement & drug administration, a pulse as a Display, and a battery to power itself or the rest of a manikin. Each of these would have their own input & output requirements & configurations. 
 
+### Published & Subscribed Data
+Modules also need to publish what data/messages they publish & subscribe.
+
 ##### Implementation Notes
 We're currently leaning heavily toward XML-based Operational Schema, with XML Schema defining the structure. The actual configuration settings for a module will also be defined in XML and delivered to modules via a standard configuration DDS Topic.
 

@@ -2,7 +2,7 @@
 
 ## Module Power Consumption
 
-Hardware modules may receive power via the Power over Ethernet standard IEEE 802.3at (and possibly draft 802.3bt). Modules must monitor and their power consumption and report it via DDS (specifics still TBD).
+Hardware modules may receive power via the Power over Ethernet (draft) standard IEEE 802.3bt. Modules must monitor and their power consumption and report it via DDS (specifics still TBD).
 
 ## Module Battery Capabilities
 

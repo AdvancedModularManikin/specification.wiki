@@ -1,5 +1,7 @@
 # Power System Architecture
 
+![Power System Architecture Diagram](https://raw.githubusercontent.com/AdvancedModularManikin/specification/master/Power_System_Architecture.jpg)
+
 ## Module Power Consumption
 
 Hardware modules may receive power via the Power over Ethernet (draft) standard IEEE 802.3bt. Modules must monitor and their power consumption and report it via DDS (specifics still TBD).

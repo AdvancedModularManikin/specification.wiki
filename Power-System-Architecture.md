@@ -1,4 +1,4 @@
-![Power System Architecture Diagram](https://raw.githubusercontent.com/AdvancedModularManikin/specification/master/Power_System_Architecture.jpg)
+![Power System Architecture Diagram](https://raw.githubusercontent.com/AdvancedModularManikin/specification/master/diagrams/Power_System_Architecture.jpg)
 
 # Module Power Consumption
 

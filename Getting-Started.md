@@ -8,6 +8,6 @@ Step 3) ReadMe and information on the demo implementation is [available here](ht
 
 ## Questions?
 
-The AMM development team maintains an [Slack channel](https://manikin.slack.com) where you can reach the developers directly and ask questions. 
+The AMM development team maintains a [Slack](https://manikin.slack.com) where you can reach the developers directly and ask questions. If you need extra confidentiality,  we are able to set up private channels on a per company/group basis. 
 
 For access to the slack channel please email matthew[dot]pang[at]gmail[dot]com

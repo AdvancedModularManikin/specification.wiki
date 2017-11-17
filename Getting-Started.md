@@ -1,8 +1,7 @@
 # Getting started with the Advanced Modular Manikin (AMM)
 
-Step 1) Read and understand [our overview of the system], the (https://github.com/AdvancedModularManikin/specification/wiki [DDS standard documentation](http://www.omg.org/spec/DDS/) and [RTPS standard documentation](http://www.omg.org/spec/DDSI-RTPS/) 
+Step 1) Read and understand [our overview of the system], the (https://github.com/AdvancedModularManikin/specification/wiki) [DDS standard documentation](http://www.omg.org/spec/DDS/) and [RTPS standard documentation](http://www.omg.org/spec/DDSI-RTPS/) 
 
-).
 
 Step 2) Review and download the reference/demo [code here](https://github.com/AdvancedModularManikin/DDS).
 

@@ -1,8 +1,8 @@
 # UPDATE IN PROGRESS
 # Introduction
-Module functionality, inputs, and outputs are broken down into logical units called Capabilities. Modules will always have at least one Capability, and most modules will have multiple Capabilities. Each Capability of a module corresponds to some piece of functionality the module provides, such as 'Pulse', 'IV Infusion', or 'Battery'.
+Module functionality, inputs, and outputs are broken down into logical units called Capabilities. Modules will always have at least one Capability, and most modules will have multiple Capabilities. Each Capability of a module corresponds to some piece of functionality the module provides, and is designated by a short word or phrase such as 'Pulse', 'IV Infusion', or 'Battery'.
 
-Each Capability will have one or more Inputs or Outputs, and all Inputs and Outputs for a module must be grouped into Capabilities. Inputs may include power, data, and fluids. Outputs 
+Each Capability will have one or more Inputs or Outputs, and all Inputs and Outputs for a module must be grouped into Capabilities. 
 
 
 # Background

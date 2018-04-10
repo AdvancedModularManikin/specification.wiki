@@ -1,6 +1,12 @@
 # Introduction
 
-Modules will have a wide variety of functionality, often with a complex relationship of inputs, some optional, some required, and outputs. Inputs will usually include resources (data, power, fluids), configuration settings, and user actions. Resources (data, power, fluids) may also be outputs of a module, along with displays.
+# Background
+Modules will offer a wide variety of functionality, often with a complex set of inputs and outputs. Module functionality, along with the corresponding inputs and outputs needs to be consistently categorized and documented. The structure of this data 
+
+
+This model needs to provide maximum flexibility and modularity in development and functionality of modules. The data in the model need to be machine readable in a standard format between different modules and manufacturers so software can act on it consistently. Finally, the data model has to have a level of abstraction that is accessible to educators and clinicians, so they can readily understand, at a high level, what functionality modules provide, so that they can determine how well any given module will meet their educational goals.
+
+Inputs will usually include resources (power, fluids), configuration settings, and user actions. 
 
 Additionally, modules will have high-level design goals that inform what their intended use is, such as 'simulate IV placement and drug administration in the right forearm.' These conceptual capabilities need to be accessible to people who create simulated scenarios so they can ensure they have the required components to perform the desired simulation.
 

@@ -20,13 +20,3 @@ Modules also need to publish what data/messages they publish & subscribe.
 
 ##### Implementation Notes
 We're currently leaning heavily toward XML-based Operational Schema, with XML Schema defining the structure. The actual configuration settings for a module will also be defined in XML and delivered to modules via a standard configuration DDS Topic.
-
----
-
-# Runtime Configuration & Status
-
-- Status topic reports status enum (ready, initializing, error, etc.) & configuration
-- Module configuration is exposed via XML over DDS
-- Modules publish their current config
-- Module Configurator connects to system and publishes updates to module configs
-- Module Manager monitors module status topic
